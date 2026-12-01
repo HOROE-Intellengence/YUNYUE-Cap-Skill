@@ -1,0 +1,4 @@
+interface:
+  display_name: "财务审计"
+  short_description: "内部融资前财务复核：三表勾稽、脱水、核心指标与重大风险预警"
+  default_prompt: "用 $financial-audit 复核财务资料：先读报表，确认关键业务和比较口径，再按阶段规范出表并验收。"
