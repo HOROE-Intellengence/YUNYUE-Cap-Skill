@@ -1,6 +1,6 @@
 ---
 name: financial-audit
-description: "面向 FA 内部融资前财务复核，适用于三表勾稽、财务脱水、收入质量、应收回款及资金预警；按行业与阶段出具 Excel 指标、年内全年预测、重大预警及适用的科目关系 SVG；含制造业－科技成长期精简指标。"
+description: "面向 FA 内部融资前财务复核，适用于三表勾稽、财务脱水、收入质量、应收回款及资金预警；出具 Excel 指标、年内全年预测、重大预警及适用的科目关系 SVG；默认采用 8 项核心指标＋9 项其他指标。"
 ---
 
 # 财务审计
@@ -17,5 +17,5 @@ description: "面向 FA 内部融资前财务复核，适用于三表勾稽、�
 ## 规则归属
 
 - 原表保留原坐标，由脚本批量归档，不重编；取数、单位和证据定位只按[原表归档与取数](references/source-mapping.md)。所有分析页、图及预警数字统一引用「来源与计算」。
-- 先选指标模板：制造业且处于科技成长期，用[制造业－科技成长期指标](references/manufacturing-tech-growth.md)取代通用清单；其他项目沿用[通用指标](references/metrics-and-charts.md#通用指标块)。所有模板共用[当期年度测算](references/metrics-and-charts.md#当期年度测算口径)与组合图规则。行业模板的经营现金支撑月与 D09 的偿付压力测算分开，不混用分母；正式预警只用实际证据。
+- 所有行业和阶段默认使用[8 项核心指标＋9 项其他指标](references/manufacturing-tech-growth.md)。[通用指标](references/metrics-and-charts.md#通用指标块)标记为「非指名不使用」，仅在用户点名或任务明确选用「通用指标」时使用。所有模板共用[当期年度测算](references/metrics-and-charts.md#当期年度测算口径)与组合图规则。默认模板的经营现金支撑月与 D09 的偿付压力测算分开，不混用分母；正式预警只用实际证据。
 - 工作表顺序、展示边界、风险卡片、SVG 和交付放行只按[交付与验收](references/deliverables.md)。规则寻源或遇到口径冲突时再读[来源与取舍](references/sources.md)。
